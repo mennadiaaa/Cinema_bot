@@ -1,13 +1,15 @@
 {
   "https://cfc.scenecinemas.com/movie-details/above-the-below.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Above the Below",
     "shows": [
-      "6b18a103c2588581a90cb427",
-      "6b18a103c2588581a90cb429"
+      "6b18a103c2588581a90cb42a",
+      "6b18a103c2588581a90cb42b",
+      "6b18a103c2588581a90cb42c",
+      "6b18a103c2588581a90cb42d",
+      "6b18a103c2588581a90cb42e"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html": {
@@ -26,58 +28,58 @@
   },
   "https://cfc.scenecinemas.com/movie-details/belkis-turkish.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Belkis",
     "shows": [
-      "6b1876d2c2588581a90ca64b",
-      "6b1876d2c2588581a90ca64c",
-      "6b1876d2c2588581a90ca64d"
+      "6b1876d2c2588581a90ca64e",
+      "6b1876d2c2588581a90ca64f",
+      "6b1876d2c2588581a90ca650"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/bury-the-devil.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Bury The Devil",
     "shows": [
-      "6b1874e6c2588581a90ca444",
-      "6b1874e6c2588581a90ca445"
+      "6b1874e6c2588581a90ca446",
+      "6b1874e6c2588581a90ca447",
+      "6b1874e6c2588581a90ca448",
+      "6b1874e6c2588581a90ca449"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/clayface.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Clayface",
     "shows": [
-      "6b187740c2588581a90ca6b1",
-      "6b187740c2588581a90ca6b2",
-      "6b187740c2588581a90ca6b3"
+      "6b187740c2588581a90ca6b4",
+      "6b187740c2588581a90ca6b5",
+      "6b187740c2588581a90ca6b6"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/crypto-arabic.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Crypto",
     "shows": [
-      "6b1875bbc2588581a90ca4c8",
-      "6b1d97e06b389ff3870e6a4a"
+      "6b1875bbc2588581a90ca4c9",
+      "6b1875bbc2588581a90ca4ca",
+      "6b1875bbc2588581a90ca4cb",
+      "6b1875bbc2588581a90ca4cc",
+      "6b1d97e06b389ff3870e6a4b"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/dune-part-one-re-release.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Dune: Part One (Re-Release)",
     "shows": [
-      "6b187506c2588581a90ca45f"
+      "6b187506c2588581a90ca460"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/dune-part-three.html": {
@@ -101,41 +103,47 @@
   },
   "https://cfc.scenecinemas.com/movie-details/dune-part-two-re-release.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Dune: Part Two (Re-Release)",
     "shows": [
-      "6b187569c2588581a90ca48f"
+      "6b187569c2588581a90ca490"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/ebenezer.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Ebenezer",
     "shows": [
-      "6b18781dc2588581a90ca74b",
-      "6b18781dc2588581a90ca74c",
-      "6b18781dc2588581a90ca74e"
+      "6b18781dc2588581a90ca74f",
+      "6b18781dc2588581a90ca750",
+      "6b18781dc2588581a90ca751",
+      "6b18781dc2588581a90ca752",
+      "6b18781dc2588581a90ca753",
+      "6b18781dc2588581a90ca754"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/focker-in-law.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Focker In-Law",
     "shows": [
-      "6b187877c2588581a90ca7c6",
-      "6b187877c2588581a90ca7c8",
-      "6b187877c2588581a90ca7c9",
-      "6b187877c2588581a90ca7ca",
-      "6b187907c2588581a90ca878",
-      "6b187907c2588581a90ca87a",
-      "6b187907c2588581a90ca87b",
-      "6b187cd4c2588581a90cab04"
+      "6b187877c2588581a90ca7cb",
+      "6b187877c2588581a90ca7cc",
+      "6b187877c2588581a90ca7cd",
+      "6b187877c2588581a90ca7ce",
+      "6b187877c2588581a90ca7cf",
+      "6b187877c2588581a90ca7d0",
+      "6b187877c2588581a90ca7d1",
+      "6b187907c2588581a90ca87e",
+      "6b187907c2588581a90ca87f",
+      "6b187907c2588581a90ca880",
+      "6b187907c2588581a90ca881",
+      "6b187907c2588581a90ca882",
+      "6b187908c2588581a90ca884",
+      "6b187cd4c2588581a90cab05"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/forgotten-island.html": {
@@ -154,36 +162,40 @@
   },
   "https://cfc.scenecinemas.com/movie-details/grin.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Grin",
     "shows": [
-      "6b1874d3c2588581a90ca421",
-      "6b1874d3c2588581a90ca422"
+      "6b1874d3c2588581a90ca423",
+      "6b1874d3c2588581a90ca424",
+      "6b1874d3c2588581a90ca425",
+      "6b1874d3c2588581a90ca426"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/hadoota-arabic.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Hadoota",
     "shows": [
-      "6b187690c2588581a90ca5fb",
-      "6b187690c2588581a90ca5fc",
-      "6b187690c2588581a90ca5fe",
-      "6b1878bdc2588581a90ca812",
-      "6b1878bdc2588581a90ca815",
-      "6b1878bdc2588581a90ca816",
-      "6b18797dc2588581a90ca8fd",
-      "6b18797dc2588581a90ca8ff",
-      "6b18797dc2588581a90ca900",
-      "6b18797dc2588581a90ca901",
-      "6b1ea7ff6b389ff3870eacbd",
-      "6b1ea7ff6b389ff3870eacbe",
-      "6b1ea7ff6b389ff3870eacbf",
-      "6b1ea7ff6b389ff3870eacc0"
+      "6b187690c2588581a90ca5ff",
+      "6b187690c2588581a90ca600",
+      "6b187690c2588581a90ca601",
+      "6b187690c2588581a90ca602",
+      "6b187690c2588581a90ca603",
+      "6b187690c2588581a90ca604",
+      "6b1878bdc2588581a90ca817",
+      "6b1878bdc2588581a90ca818",
+      "6b1878bdc2588581a90ca819",
+      "6b1878bdc2588581a90ca81a",
+      "6b1878bdc2588581a90ca81b",
+      "6b18797dc2588581a90ca902",
+      "6b18797dc2588581a90ca903",
+      "6b18797dc2588581a90ca904",
+      "6b18797dc2588581a90ca905",
+      "6b18797dc2588581a90ca906",
+      "6b18797dc2588581a90ca907",
+      "6b18797dc2588581a90ca908"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/heart-of-the-beast.html": {
@@ -197,22 +209,26 @@
   },
   "https://cfc.scenecinemas.com/movie-details/hexed-arabic.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Hexed - Arabic (dubbed)",
     "shows": [
-      "6b18770ec2588581a90ca689"
+      "6b18770ec2588581a90ca68a",
+      "6b18770ec2588581a90ca68b",
+      "6b18770ec2588581a90ca68c",
+      "6b18770ec2588581a90ca68d"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/hexed.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Hexed",
     "shows": [
-      "6b187a03c2588581a90ca9a3"
+      "6b187a03c2588581a90ca9a4",
+      "6b187a03c2588581a90ca9a5",
+      "6b187a03c2588581a90ca9a6",
+      "6b187a03c2588581a90ca9a7"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/how-to-rob-a-bank.html": {
@@ -227,13 +243,12 @@
   },
   "https://cfc.scenecinemas.com/movie-details/i-play-rocky.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "I Play Rocky",
     "shows": [
-      "6b187636c2588581a90ca562",
-      "6b187636c2588581a90ca563"
+      "6b187636c2588581a90ca564",
+      "6b187636c2588581a90ca565"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/lela-bazit-khalis-arabic.html": {
@@ -255,29 +270,39 @@
   },
   "https://cfc.scenecinemas.com/movie-details/maserati-the-brothers.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Maserati: The Brothers",
     "shows": [
-      "6b187773c2588581a90ca6df",
-      "6b187773c2588581a90ca6e1",
-      "6b187773c2588581a90ca6e2",
-      "6b187773c2588581a90ca6e3",
-      "6b18793dc2588581a90ca8b8"
+      "6b187773c2588581a90ca6e4",
+      "6b187773c2588581a90ca6e5",
+      "6b187773c2588581a90ca6e6",
+      "6b187773c2588581a90ca6e7",
+      "6b187773c2588581a90ca6e8",
+      "6b187773c2588581a90ca6e9",
+      "6b187773c2588581a90ca6ea",
+      "6b18793dc2588581a90ca8b9",
+      "6b18793dc2588581a90ca8bc",
+      "6b18793dc2588581a90ca8bd"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/matloub-aelyan.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Matloub Aelyan",
     "shows": [
-      "6b18765dc2588581a90ca5a2",
-      "6b18765dc2588581a90ca5a4",
-      "6b18765dc2588581a90ca5a5",
-      "6b18765dc2588581a90ca5a6"
+      "6b18765dc2588581a90ca5a7",
+      "6b18765dc2588581a90ca5a8",
+      "6b18765dc2588581a90ca5a9",
+      "6b18765dc2588581a90ca5aa",
+      "6b18765dc2588581a90ca5ab",
+      "6b18765dc2588581a90ca5ac",
+      "6b18765dc2588581a90ca5ad",
+      "6b18799ec2588581a90ca931",
+      "6b18799ec2588581a90ca932",
+      "6b18799ec2588581a90ca933",
+      "6b18799ec2588581a90ca934"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/paper-tiger.html": {
@@ -314,20 +339,25 @@
   },
   "https://cfc.scenecinemas.com/movie-details/spider-man-brand-new-brand-new-day.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Spider-Man: (Brand New) Brand New Day",
-    "shows": []
+    "shows": [
+      "6b187518c2588581a90ca473",
+      "6b187518c2588581a90ca474",
+      "6b187518c2588581a90ca475"
+    ]
   },
   "https://cfc.scenecinemas.com/movie-details/the-cat-in-the-hat-arabic.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "The Cat In The Hat - Arabic (dubbed)",
     "shows": [
-      "6b1876bcc2588581a90ca62e"
+      "6b1876bcc2588581a90ca62f",
+      "6b1876bcc2588581a90ca630",
+      "6b1876bcc2588581a90ca631",
+      "6b1876bcc2588581a90ca632"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/the-cat-in-the-hat.html": {
@@ -339,53 +369,57 @@
   },
   "https://cfc.scenecinemas.com/movie-details/the-hunger-games-sunrise-on-the-reaping.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "The Hunger Games: Sunrise on the Reaping",
     "shows": [
-      "6b1879cdc2588581a90ca969",
-      "6b1879cdc2588581a90ca96a",
-      "6b1879cdc2588581a90ca96b"
+      "6b1879cdc2588581a90ca96d",
+      "6b1879cdc2588581a90ca96e",
+      "6b1879cdc2588581a90ca96f",
+      "6b1879cdc2588581a90ca970",
+      "6b1879cdc2588581a90ca971"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/the-odyssey-re-release.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "The Odyssey (Re-Release)",
     "shows": [
-      "6b187e58c2588581a90cabd0"
+      "6b187e58c2588581a90cabd1"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/violent-night-2.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026",
       "15-12-2026"
     ],
     "name": "Violent Night 2",
     "shows": [
-      "6b187843c2588581a90ca789",
-      "6b187843c2588581a90ca78a",
-      "6b187843c2588581a90ca78c",
-      "6b187a23c2588581a90ca9c4",
-      "6b187a23c2588581a90ca9c5",
-      "6b187a23c2588581a90ca9c6"
+      "6b187843c2588581a90ca78d",
+      "6b187843c2588581a90ca78e",
+      "6b187843c2588581a90ca78f",
+      "6b187843c2588581a90ca790",
+      "6b187843c2588581a90ca791",
+      "6b187843c2588581a90ca792",
+      "6b187a23c2588581a90ca9c7",
+      "6b187a23c2588581a90ca9c8",
+      "6b187a23c2588581a90ca9c9"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/wala-kan-ala-albal.html": {
     "dates": [
-      "13-12-2026",
       "14-12-2026"
     ],
     "name": "Wala Kan Ala Albal",
     "shows": [
-      "6b1875f6c2588581a90ca51b",
-      "6b1875f6c2588581a90ca51d",
-      "6b1875f6c2588581a90ca51e",
-      "6b1875f6c2588581a90ca51f"
+      "6b1875f6c2588581a90ca520",
+      "6b1875f6c2588581a90ca521",
+      "6b1875f6c2588581a90ca522",
+      "6b1875f6c2588581a90ca523",
+      "6b1875f6c2588581a90ca524",
+      "6b1875f6c2588581a90ca525",
+      "6b1875f6c2588581a90ca526"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/you-can-see-everything.html": {
@@ -411,13 +445,12 @@
   },
   "https://district5.scenecinemas.com/movie-details/clayface.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Clayface",
     "shows": [
-      "6b1834fc6f33d0283204a56f",
-      "6b1834fc6f33d0283204a570"
+      "6b1c34d76f33d0283205be69"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/crypto-arabic.html": {
@@ -433,11 +466,13 @@
   },
   "https://district5.scenecinemas.com/movie-details/dune-part-one-re-release.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Dune: Part One (Re-Release)",
-    "shows": []
+    "shows": [
+      "6b1dc82b6f33d02832062b00"
+    ]
   },
   "https://district5.scenecinemas.com/movie-details/dune-part-three.html": {
     "dates": [
@@ -461,11 +496,13 @@
   },
   "https://district5.scenecinemas.com/movie-details/dune-part-two-re-release.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Dune: Part Two (Re-Release)",
-    "shows": []
+    "shows": [
+      "6b1dc83f6f33d02832062b01"
+    ]
   },
   "https://district5.scenecinemas.com/movie-details/ebenezer.html": {
     "dates": [
@@ -480,15 +517,18 @@
   },
   "https://district5.scenecinemas.com/movie-details/focker-in-law.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Focker In-Law",
     "shows": [
-      "6b1839876f33d0283204a76e",
-      "6b1839876f33d0283204a76f",
-      "6b1839876f33d0283204a770",
-      "6b1839876f33d0283204a772"
+      "6b1dc86c6f33d02832062b07",
+      "6b1dc86c6f33d02832062b08",
+      "6b1dc86c6f33d02832062b09",
+      "6b1dc86c6f33d02832062b0a",
+      "6b1dc86c6f33d02832062b0b",
+      "6b1dc86c6f33d02832062b0c",
+      "6b1dc86c6f33d02832062b0d"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/forgotten-island.html": {
@@ -505,35 +545,35 @@
   },
   "https://district5.scenecinemas.com/movie-details/hadoota-arabic.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Hadoota",
     "shows": [
-      "6b1838bc6f33d0283204a703",
-      "6b1838bc6f33d0283204a706",
-      "6b1838bc6f33d0283204a707",
-      "6b1838e96f33d0283204a71d",
-      "6b1838e96f33d0283204a71e",
-      "6b1838e96f33d0283204a720",
-      "6b1839bd6f33d0283204a79e",
-      "6b1839bd6f33d0283204a79f",
-      "6b183b736f33d0283204a85b",
-      "6b1e9aac6f33d02832063fa9",
-      "6b1e9aac6f33d02832063fab",
-      "6b1e9ac56f33d02832063fac",
-      "6b1e9ac56f33d02832063fad",
-      "6b1e9ac56f33d02832063fae"
+      "6b1c35ad6f33d0283205bf82",
+      "6b1c35ad6f33d0283205bf83",
+      "6b1c35c26f33d0283205bfa2",
+      "6b1c35c26f33d0283205bfa3",
+      "6b1c35c26f33d0283205bfa4",
+      "6b1dc88f6f33d02832062b16",
+      "6b1dc88f6f33d02832062b17",
+      "6b1dc88f6f33d02832062b18",
+      "6b1dc88f6f33d02832062b19",
+      "6b1dc88f6f33d02832062b1a",
+      "6b1dc88f6f33d02832062b1b",
+      "6b1dc88f6f33d02832062b1c"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/hexed.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Hexed",
     "shows": [
-      "6b1837626f33d0283204a655"
+      "6b1c35206f33d0283205bebc",
+      "6b1c35206f33d0283205bebd",
+      "6b1c35206f33d0283205bebe"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/how_to_rob_a_bank.html": {
@@ -545,12 +585,13 @@
   },
   "https://district5.scenecinemas.com/movie-details/i-play-rocky.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "I Play Rocky",
     "shows": [
-      "6b1834d56f33d0283204a55a"
+      "6b1c34ed6f33d0283205be7e",
+      "6b1c34ed6f33d0283205be7f"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/lela-bazit-khalis-arabic.html": {
@@ -560,16 +601,17 @@
   },
   "https://district5.scenecinemas.com/movie-details/maserati-the-brothers.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Maserati: The Brothers",
     "shows": [
-      "6b18386f6f33d0283204a6d4",
-      "6b18386f6f33d0283204a6d6",
-      "6b18386f6f33d0283204a6d7",
-      "6b18386f6f33d0283204a6d8",
-      "6b183a046f33d0283204a7bd"
+      "6b1c35796f33d0283205bf42",
+      "6b1c35796f33d0283205bf43",
+      "6b1c35796f33d0283205bf44",
+      "6b1dc8ae6f33d02832062b31",
+      "6b1dc8ae6f33d02832062b32",
+      "6b1dc8ae6f33d02832062b33"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/matloub-aelyan.html": {
@@ -605,12 +647,14 @@
   },
   "https://district5.scenecinemas.com/movie-details/the-cat-in-the-hat.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "The Cat In The Hat",
     "shows": [
-      "6b1837f46f33d0283204a6a2"
+      "6b1c35516f33d0283205befb",
+      "6b1c35516f33d0283205befc",
+      "6b1c35516f33d0283205befd"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/the-hunger-games-sunrise-on-the-reaping.html": {
@@ -633,34 +677,37 @@
   },
   "https://district5.scenecinemas.com/movie-details/violent-night-2.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Violent Night 2",
     "shows": [
-      "6b183a3d6f33d0283204a7e3"
+      "6b1dc8c16f33d02832062b37",
+      "6b1dc8c16f33d02832062b38",
+      "6b1dc8c16f33d02832062b39"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/wala-kan-ala-albal.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "Wala Kan Ala Albal",
     "shows": [
-      "6afcad8d475a2207de097ec0",
-      "6afcad8d475a2207de097ec3",
-      "6afcad8d475a2207de097ec4"
+      "6afcad8d475a2207de097ec5",
+      "6afcad8d475a2207de097ec6",
+      "6afcad8d475a2207de097ec8"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/you-can-see-everything.html": {
     "dates": [
-      "13-12-2026",
-      "14-12-2026"
+      "14-12-2026",
+      "15-12-2026"
     ],
     "name": "You Can See Everything",
     "shows": [
-      "6b18353f6f33d0283204a58e"
+      "6b1c350b6f33d0283205be93",
+      "6b1c350b6f33d0283205be94"
     ]
   }
 }
