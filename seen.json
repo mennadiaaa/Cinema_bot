@@ -18,19 +18,7 @@
       "23-12-2026"
     ],
     "name": "Avengers: Doomsday",
-    "shows": [
-      "6ae28d8693ab5e6f3c45602b",
-      "6b2246f56b389ff38710123e",
-      "6b2246f56b389ff387101242",
-      "6b22470c6b389ff387101284",
-      "6b23a8436b389ff38711f4df",
-      "6b23ae396b389ff38711fa66",
-      "6b23ae396b389ff38711fa67",
-      "6b23de9e6b389ff38712444c",
-      "6b23e01d6b389ff3871247ed",
-      "6b23e01d6b389ff3871247ee",
-      "6b23f2576b389ff3871272e2"
-    ]
+    "shows": []
   },
   "https://cfc.scenecinemas.com/movie-details/belkis-turkish.html": {
     "dates": [
@@ -88,12 +76,7 @@
       "23-12-2026"
     ],
     "name": "Dune: Part Three",
-    "shows": [
-      "6ae4ea6b93ab5e6f3c48b4c2",
-      "6ae4ea6b93ab5e6f3c48b4c6",
-      "6b2257616b389ff387102359",
-      "6b2257616b389ff38710235a"
-    ]
+    "shows": []
   },
   "https://cfc.scenecinemas.com/movie-details/dune-part-two-re-release.html": {
     "dates": [
@@ -127,9 +110,7 @@
       "23-12-2026"
     ],
     "name": "Focker In-Law",
-    "shows": [
-      "6b2254af6b389ff387101f62"
-    ]
+    "shows": []
   },
   "https://cfc.scenecinemas.com/movie-details/forgotten-island.html": {
     "dates": [
@@ -170,11 +151,7 @@
     ],
     "name": "Hadoota",
     "shows": [
-      "6b2256d46b389ff38710229d",
-      "6b2256d46b389ff38710229f",
-      "6b2257786b389ff387102390",
-      "6b2257786b389ff387102392",
-      "6b24032a6b389ff3871299cb"
+      "6b2256d46b389ff38710229f"
     ]
   },
   "https://cfc.scenecinemas.com/movie-details/heart-of-the-beast.html": {
@@ -261,7 +238,6 @@
     ],
     "name": "Matloub Aelyan",
     "shows": [
-      "6b23abb16b389ff38711f7cd",
       "6b23abb16b389ff38711f7ce"
     ]
   },
@@ -336,9 +312,7 @@
       "23-12-2026"
     ],
     "name": "The Hunger Games: Sunrise on the Reaping",
-    "shows": [
-      "6b241a406b389ff38712cced"
-    ]
+    "shows": []
   },
   "https://cfc.scenecinemas.com/movie-details/the-odyssey-re-release.html": {
     "dates": [
@@ -387,10 +361,7 @@
     ],
     "name": "Avengers: Doomsday",
     "shows": [
-      "6b22ca161b4bbcc7380d0e86",
-      "6b22f8c71b4bbcc7380d4ed0",
-      "6b22f8e61b4bbcc7380d4f1c",
-      "6b2410571b4bbcc7380e2db1"
+      "6b243df91b4bbcc7380e6c5c"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/clayface.html": {
@@ -432,8 +403,7 @@
     ],
     "name": "Dune: Part Three",
     "shows": [
-      "6ae4e904e95f9a06741b6923",
-      "6ae4e904e95f9a06741b6924"
+      "6ae4e904e95f9a06741b6923"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/dune-part-two-re-release.html": {
@@ -455,9 +425,7 @@
       "23-12-2026"
     ],
     "name": "Ebenezer",
-    "shows": [
-      "6b22c3f41b4bbcc7380d0771"
-    ]
+    "shows": []
   },
   "https://district5.scenecinemas.com/movie-details/focker-in-law.html": {
     "dates": [
@@ -496,10 +464,7 @@
     ],
     "name": "Hadoota",
     "shows": [
-      "6b22c9e91b4bbcc7380d0e29",
-      "6b22ca431b4bbcc7380d0ecf",
-      "6b22ca431b4bbcc7380d0ed1",
-      "6b240b511b4bbcc7380e287b"
+      "6b22c9e91b4bbcc7380d0e29"
     ]
   },
   "https://district5.scenecinemas.com/movie-details/hexed.html": {
@@ -595,10 +560,7 @@
       "23-12-2026"
     ],
     "name": "The Hunger Games: Sunrise on the Reaping",
-    "shows": [
-      "6b22c9321b4bbcc7380d0d12",
-      "6b22c9321b4bbcc7380d0d13"
-    ]
+    "shows": []
   },
   "https://district5.scenecinemas.com/movie-details/the-odyssey.html": {
     "dates": [
