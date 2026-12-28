@@ -599,5 +599,44 @@
     ],
     "name": "You Can See Everything",
     "shows": []
+  },
+  "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html": {
+    "dates": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "name": "Dune: Part Three",
+    "shows": [
+      "6b25bf091b4bbcc7380f459e",
+      "6b25bf091b4bbcc7380f459f",
+      "6b25bf091b4bbcc7380f45a0",
+      "6b25bf091b4bbcc7380f45a1",
+      "6b25bf091b4bbcc7380f45a2",
+      "6b25bf091b4bbcc7380f45a3",
+      "6b25bf091b4bbcc7380f45a4",
+      "6b25bf091b4bbcc7380f45a5",
+      "6b25bf091b4bbcc7380f45a6",
+      "6b25bf091b4bbcc7380f45a7",
+      "6b25bf091b4bbcc7380f45a8",
+      "6b25bf091b4bbcc7380f45a9",
+      "6b25bf091b4bbcc7380f45aa",
+      "6b25bf091b4bbcc7380f45ab",
+      "6b25bf091b4bbcc7380f45ac",
+      "6b2990701b4bbcc73810d7be",
+      "6b2990701b4bbcc73810d7bf",
+      "6b2990701b4bbcc73810d7c0",
+      "6b2990701b4bbcc73810d7c1",
+      "6b2990701b4bbcc73810d7c2",
+      "6b2990701b4bbcc73810d7c3",
+      "6b2990701b4bbcc73810d7c4",
+      "6b2990701b4bbcc73810d7c5",
+      "6b2990701b4bbcc73810d7c6",
+      "6b2990701b4bbcc73810d7c7",
+      "6b2990701b4bbcc73810d7c8",
+      "6b2990701b4bbcc73810d7c9",
+      "6b2990701b4bbcc73810d7ce",
+      "6b2990701b4bbcc73810d7cf"
+    ]
   }
 }
